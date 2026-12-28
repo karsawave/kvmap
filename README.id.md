@@ -1,10 +1,28 @@
 # kvmap
 
+[![check](https://github.com/karsawave/kvmap/actions/workflows/check.yml/badge.svg)](https://github.com/karsawave/kvmap/actions/workflows/check.yml)
+[![release](https://img.shields.io/github/v/release/karsawave/kvmap)](https://github.com/karsawave/kvmap/releases)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 [English](README.md) · **Bahasa Indonesia**
 
 kvmap (Karsa Wave Map) menunjukkan apa saja yang bisa terkena sebuah perbaikan. Beri nama fungsi, file, atau ID temuan dari laporan [kwav](https://github.com/karsawave/kwav), lalu kvmap menampilkan kode yang memakainya dan test yang menjangkaunya.
 
 kvmap hanya membaca dan bekerja lokal. [Graphify](https://github.com/Graphify-Labs/graphify) mengurai kode di komputer Anda, tanpa LLM, dan petanya disimpan di `~/.cache/kvmap/`, di luar proyek.
+
+## Contoh hasil
+
+```
+Peta: 29 file, 535 simbol, 951 ketergantungan
+
+wajib_lolos: skills/kvidi/scripts/gate.py:823
+Dipakai oleh 18 simbol di 5 file, dalam 2 langkah
+- skills/kvidi/scripts/package.py:84 teks()
+- skills/kvidi/scripts/render.py:317 susun()
+- 16 lainnya
+Test yang menjangkaunya: ditemukan di teks: test_render.py, test_tts.py
+Langkah berikutnya: jalankan test itu setelah perubahan.
+```
 
 ## Pasang
 
