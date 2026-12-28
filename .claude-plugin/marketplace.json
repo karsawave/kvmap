@@ -1,0 +1,11 @@
+{
+  "name": "kvmap",
+  "owner": { "name": "karsawave" },
+  "plugins": [
+    {
+      "name": "kvmap",
+      "source": "./",
+      "description": "Dependency map for kwav: what uses a function, file, or finding, and what a fix can break. Read-only and local, built on Graphify."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "kvmap",
+  "version": "0.1.0",
+  "description": "Dependency map for kwav: what uses a function, file, or finding, and what a fix can break. Read-only and local, built on Graphify.",
+  "author": { "name": "karsawave" },
+  "license": "MIT",
+  "homepage": "https://github.com/karsawave/kvmap",
+  "repository": "github:karsawave/kvmap",
+  "keywords": ["dependencies", "impact", "code-graph", "graphify", "kwav"]
+}
