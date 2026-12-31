@@ -57,6 +57,7 @@ def main():
             same = start("--impact", "same", code=1)
             nope = start("--impact", "nope", code=1)
             ignored = start("--impact", "ancient", code=1)
+            flag = start("--impact", "speak", "--ignore", "lib/", code=1)
             mixed = start("--impact", "nope", "total", code=1)
 
         assert "src/money.py:1 total()" in overview.result()
@@ -80,6 +81,7 @@ def main():
         assert "ambiguous" in out and "src/a.py:1" in out and "src/b.py:1" in out, out
         assert "not in the map" in nope.result()
         assert "not in the map" in ignored.result()
+        assert "not in the map" in flag.result()
         assert "invoice()" in mixed.result()
 
         # These share one cache, so they run in order.

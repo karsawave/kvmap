@@ -5,7 +5,7 @@
     {
       "name": "kvmap",
       "source": "./",
-      "description": "Dependency map for kwav: what uses a function, file, or finding, and what a fix can break. Read-only and local, built on Graphify."
+      "description": "Dependency map of a project: what uses a function, file, or audit finding, and what a fix can break. Read-only and local, built on Graphify."
     }
   ]
 }
