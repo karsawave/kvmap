@@ -2,6 +2,7 @@
 
 This repo is one Agent Skill, `skills/kvmap/`, and one subagent, `agents/kvmap-navigator.md`. kwav uses them for `/kwav map`.
 
+- This skill must work on its own and when any agent or skill calls it. kwav is one caller, never a requirement: do not make a step depend on kwav being installed, on its files, or on another skill. Anything from another skill is optional input with a fallback, and the subagent talks about "the caller", not kwav.
 - Everything in the skill is English. Docs come in pairs: `README.md` (English) and `README.id.md` (Indonesian).
 - Graphify is the engine. Call its command, never copy its code. `scripts/map.py` reads `graph.json`; if a new Graphify version changes that format, change the script and the pinned version in `check.yml`.
 - Keep it read-only and local: always `--code-only` and `--out` outside the project.

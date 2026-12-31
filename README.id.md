@@ -6,7 +6,7 @@
 
 [English](README.md) · **Bahasa Indonesia**
 
-kvmap (Karsa Wave Map) menunjukkan apa saja yang bisa terkena sebuah perbaikan. Beri nama fungsi, file, atau ID temuan dari laporan [kwav](https://github.com/karsawave/kwav), lalu kvmap menampilkan kode yang memakainya dan test yang menjangkaunya.
+kvmap (Karsa Wave Map) menunjukkan apa saja yang bisa terkena sebuah perbaikan. Beri nama fungsi, file, atau ID temuan dari laporan audit ([kwav](https://github.com/karsawave/kwav) atau alat lain), lalu kvmap menampilkan kode yang memakainya dan test yang menjangkaunya.
 
 kvmap hanya membaca dan bekerja lokal. [Graphify](https://github.com/Graphify-Labs/graphify) mengurai kode di komputer Anda, tanpa LLM, dan petanya disimpan di `~/.cache/kvmap/`, di luar proyek.
 
@@ -39,15 +39,15 @@ Dari hasil clone, salin `skills/kvmap` ke `~/.claude/skills/` dan `agents/kvmap-
 ## Pakai
 
 ```
-/kwav peta                kode yang paling banyak dipakai
-/kwav peta SEC-13         apa saja yang bisa terkena perbaikan sebuah temuan
-/kwav peta src/api        pemakai sebuah folder, file, atau simbol
+/kvmap                 kode yang paling banyak dipakai
+/kvmap SEC-13          apa saja yang bisa terkena perbaikan sebuah temuan
+/kvmap src/api         pemakai sebuah folder, file, atau simbol
 ```
 
-`/kvmap` juga bisa, begitu pula pertanyaan biasa: "apa yang rusak kalau total() diubah?" Skripnya bisa dijalankan sendiri:
+Pertanyaan biasa juga bisa: "apa yang rusak kalau total() diubah?" kwav tidak wajib. Kalau terpasang, `/kwav peta` hasilnya sama, dan agent atau skill lain bisa menjalankan subagent `kvmap-navigator`. Skripnya bisa dijalankan sendiri:
 
 ```
-python -I skills/kvmap/scripts/map.py <proyek> [--impact TARGET ...] [--depth N]
+python -I skills/kvmap/scripts/map.py <proyek> [--impact TARGET ...] [--depth N] [--ignore FOLDER ...]
 ```
 
 ## Batasan

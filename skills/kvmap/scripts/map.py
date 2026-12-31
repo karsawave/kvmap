@@ -1,6 +1,6 @@
-"""Dependency map of a project, for kwav. Graphify builds the graph; this reads it.
+"""Dependency map of a project. Graphify builds the graph; this reads it.
 
-Usage: map.py <project> [--impact TARGET ...] [--depth N]
+Usage: map.py <project> [--impact TARGET ...] [--depth N] [--ignore FOLDER ...]
 TARGET is a symbol, a file, a folder, or path:line.
 Exit: 0 done, 1 a target was not found or is ambiguous, 2 no map could be built.
 """
@@ -45,7 +45,8 @@ def build(project):
     return json.loads(graph.read_text(encoding="utf-8"))
 
 
-def ignored_folders(project):
+def ignored_folders(project, requested):
+    """Built-in folders, the ones on the command line, and the optional kwav config."""
     try:
         config = json.loads((project / ".kwav.json").read_text(encoding="utf-8-sig"))
         extra = config.get("ignore", [])
@@ -56,7 +57,7 @@ def ignored_folders(project):
     except (ValueError, AttributeError):
         print("Warning: .kwav.json could not be read, its ignore list is not applied")
         extra = []
-    return ["/" + str(i).replace("\\", "/").strip("/") + "/" for i in IGNORE + extra if str(i).strip("/\\ ")]
+    return ["/" + str(i).replace("\\", "/").strip("/") + "/" for i in IGNORE + requested + extra if str(i).strip("/\\ ")]
 
 
 class Map:
@@ -235,15 +236,16 @@ def show_overview(m):
 def main():
     for stream in (sys.stdout, sys.stderr):
         stream.reconfigure(encoding="utf-8", errors="replace")
-    parser = argparse.ArgumentParser(description="Dependency map of a project, for kwav.")
+    parser = argparse.ArgumentParser(description="Dependency map of a project.")
     parser.add_argument("project")
     parser.add_argument("--impact", nargs="+", metavar="TARGET", default=[])
     parser.add_argument("--depth", type=int, choices=range(1, 6), default=2)
+    parser.add_argument("--ignore", nargs="+", metavar="FOLDER", default=[], help="folders to leave out of the map")
     args = parser.parse_args()
     project = Path(args.project).resolve()
     if not project.is_dir():
         fail(f"Not a folder: {project}")
-    m = Map(project, build(project), ignored_folders(project))
+    m = Map(project, build(project), ignored_folders(project, args.ignore))
     if not m.nodes:
         fail("No code that can be mapped.")
     print(f"Map: {len(m.files)} files, {len(m.nodes)} symbols, {m.edges} dependencies")

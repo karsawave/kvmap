@@ -6,7 +6,7 @@
 
 **English** · [Bahasa Indonesia](README.id.md)
 
-kvmap (Karsa Wave Map) shows what a fix can touch. Give it a function, a file, or a finding ID from a [kwav](https://github.com/karsawave/kwav) report, and it lists the code that uses it and the tests that reach it.
+kvmap (Karsa Wave Map) shows what a fix can touch. Give it a function, a file, or a finding ID from an audit report ([kwav](https://github.com/karsawave/kwav) or any other tool), and it lists the code that uses it and the tests that reach it.
 
 It is read-only and local. [Graphify](https://github.com/Graphify-Labs/graphify) parses the code on your machine, without an LLM, and the map is kept in `~/.cache/kvmap/`, outside your project.
 
@@ -39,15 +39,15 @@ From a clone, copy `skills/kvmap` to `~/.claude/skills/` and `agents/kvmap-navig
 ## Usage
 
 ```
-/kwav map                 the most used code
-/kwav map SEC-13          what the fix for a finding can touch
-/kwav map src/api         users of a folder, file, or symbol
+/kvmap                 the most used code
+/kvmap SEC-13          what the fix for a finding can touch
+/kvmap src/api         users of a folder, file, or symbol
 ```
 
-`/kvmap` works too, and so do plain questions: "what breaks if I change total()?" The script also runs on its own:
+Plain questions work too: "what breaks if I change total()?" kwav is not required. With it installed, `/kwav map` does the same, and any other agent or skill can start the `kvmap-navigator` subagent. The script also runs on its own:
 
 ```
-python -I skills/kvmap/scripts/map.py <project> [--impact TARGET ...] [--depth N]
+python -I skills/kvmap/scripts/map.py <project> [--impact TARGET ...] [--depth N] [--ignore FOLDER ...]
 ```
 
 ## Limits
