@@ -57,9 +57,25 @@ python -I skills/kvmap/scripts/map.py <proyek> [--impact TARGET ...] [--depth N]
 - Graphify melewatkan sebagian include dan panggilan level atas di PHP. File yang hanya menyebut nama target ditampilkan terpisah untuk dicek manual.
 - Hubungan bertanda "(inferred)" adalah dugaan Graphify, bukan rujukan eksplisit di kode.
 
+## Skill terkait
+
+kvmap bisa dipakai sendiri. Skill lain dari keluarga yang sama ini opsional, masing-masing di repo sendiri:
+
+| Skill | Kegunaan |
+|---|---|
+| [kwav](https://github.com/karsawave/kwav) | Mengaudit seluruh proyek atau satu bidang, lalu menyimpan laporan |
+| [kvgate](https://github.com/karsawave/kvgate) | Verdict atas perubahan sebelum merge atau deploy |
+| [kvemo](https://github.com/karsawave/kvemo) | Riwayat temuan audit: terbuka, diperbaiki, muncul lagi |
+| [GuShot](https://github.com/karsawave/gushot) | Screenshot untuk buku panduan |
+| [kvidi](https://github.com/karsawave/kvidi) | Video, demo aplikasi, dan tutorial |
+
 ## Kredit
 
 Graph serta pemisahan hubungan yang tertulis dan yang diduga berasal dari [Graphify](https://github.com/Graphify-Labs/graphify). kvmap menjalankannya sebagai perintah terpisah dan tidak memuat kodenya. Untuk pertanyaan tentang dokumen, atau graph interaktif, pakai Graphify langsung.
+
+## Berkontribusi
+
+Aturan kerja dan perintah test ada di [AGENTS.md](AGENTS.md). Bug dan ide masuk ke [issues](https://github.com/karsawave/kvmap/issues/new/choose). Perubahan per versi: [CHANGELOG.md](CHANGELOG.md).
 
 ## Lisensi
 
