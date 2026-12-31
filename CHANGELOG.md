@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## kvmap (Karsa Wave Map) 0.2.0 · 2026-12-31
 - Works without kwav: finding IDs are looked up in reports of any tool, and `--ignore` leaves folders out without a `.kwav.json`
 
 ## kvmap (Karsa Wave Map) 0.1.0 · 2026-12-28

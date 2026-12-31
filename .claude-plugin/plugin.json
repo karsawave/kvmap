@@ -1,6 +1,6 @@
 {
   "name": "kvmap",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Dependency map of a project: what uses a function, file, or audit finding, and what a fix can break. Read-only and local, built on Graphify.",
   "author": { "name": "karsawave" },
   "license": "MIT",
