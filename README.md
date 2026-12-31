@@ -68,6 +68,7 @@ kvmap works on its own. These skills from the same family are optional, and each
 | [kvemo](https://github.com/karsawave/kvemo) | History of audit findings: open, fixed, back again |
 | [GuShot](https://github.com/karsawave/gushot) | Screenshots for user guides |
 | [kvidi](https://github.com/karsawave/kvidi) | Videos, app demos, and tutorials |
+| [kvarti](https://github.com/karsawave/kvarti) | Articles for a blog or website, with SEO and GEO metadata |
 
 ## Credits
 

@@ -68,6 +68,7 @@ kvmap bisa dipakai sendiri. Skill lain dari keluarga yang sama ini opsional, mas
 | [kvemo](https://github.com/karsawave/kvemo) | Riwayat temuan audit: terbuka, diperbaiki, muncul lagi |
 | [GuShot](https://github.com/karsawave/gushot) | Screenshot untuk buku panduan |
 | [kvidi](https://github.com/karsawave/kvidi) | Video, demo aplikasi, dan tutorial |
+| [kvarti](https://github.com/karsawave/kvarti) | Artikel untuk blog atau website, dengan metadata SEO dan GEO |
 
 ## Kredit
 
