@@ -4,7 +4,7 @@ description: kvmap (Karsa Wave Map). Use when the user asks what depends on a fu
 license: MIT
 compatibility: Works without kwav. Needs Python 3.9+ and the graphify command (PyPI package graphifyy, tested with 0.9.69).
 metadata:
-  version: "0.2.0"
+  version: "0.2.1"
   author: karsawave
   repository: https://github.com/karsawave/kvmap
 ---

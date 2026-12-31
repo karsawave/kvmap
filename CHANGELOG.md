@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## kvmap (Karsa Wave Map) 0.2.1 · 2026-12-31
 - The `kvmap-navigator` description puts any caller first, with kwav as an example
 - README: "Related skills" lists the other skills of the family, and a new "Contributing" section
 - Issue forms for wrong results and ideas
