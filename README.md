@@ -57,9 +57,25 @@ python -I skills/kvmap/scripts/map.py <project> [--impact TARGET ...] [--depth N
 - Graphify misses some PHP includes and top-level calls. kvmap lists files that only name the target separately, to check by hand.
 - Links marked "(inferred)" are Graphify's guess, not an explicit reference in the code.
 
+## Related skills
+
+kvmap works on its own. These skills from the same family are optional, and each has its own repo:
+
+| Skill | Use it for |
+|---|---|
+| [kwav](https://github.com/karsawave/kwav) | Audit a whole project or one area, and save a report |
+| [kvgate](https://github.com/karsawave/kvgate) | Verdict on a change before a merge or deploy |
+| [kvemo](https://github.com/karsawave/kvemo) | History of audit findings: open, fixed, back again |
+| [GuShot](https://github.com/karsawave/gushot) | Screenshots for user guides |
+| [kvidi](https://github.com/karsawave/kvidi) | Videos, app demos, and tutorials |
+
 ## Credits
 
 The graph, and the split between extracted and inferred links, come from [Graphify](https://github.com/Graphify-Labs/graphify). kvmap runs it as a separate command and contains none of its code. For questions about documents, or an interactive graph, use Graphify itself.
+
+## Contributing
+
+Read [AGENTS.md](AGENTS.md) for the working rules and test commands. Bugs and ideas go in [issues](https://github.com/karsawave/kvmap/issues/new/choose). Changes per version: [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

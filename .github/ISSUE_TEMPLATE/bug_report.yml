@@ -1,0 +1,35 @@
+name: Wrong or missing result
+description: kvmap failed, or its answer does not match the project
+labels: ["bug"]
+body:
+  - type: input
+    id: command
+    attributes:
+      label: Command or request
+      placeholder: /kvmap SEC-13
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: kvmap version
+      description: "`version` in SKILL.md"
+      placeholder: 0.2.0
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: What you got, and what you expected
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Code involved
+      description: The smallest example of the code that was mapped wrong, and its language. Remove secrets and private code.
+  - type: input
+    id: system
+    attributes:
+      label: System
+      placeholder: Windows 11, Python 3.12

@@ -1,6 +1,6 @@
 ---
 name: kvmap-navigator
-description: Read-only navigator of a project's dependency map. Runs the kvmap skill in its own context and returns the most used code, or what a change to a symbol, file, line, or audit finding can affect. Used by kwav for /kwav map, or by any agent that needs the impact of a change without reading the whole repo. Never audits or changes code.
+description: Read-only navigator of a project's dependency map. Runs the kvmap skill in its own context and returns the most used code, or what a change to a symbol, file, line, or audit finding can affect. For any agent or skill (kwav calls it for /kwav map) that needs the impact of a change without reading the whole repo. Never audits or changes code.
 tools: Read, Grep, Glob, Bash
 skills: kvmap
 ---
